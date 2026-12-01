@@ -5,7 +5,7 @@ const TOKEN_KEY = 'ecom_jwt_token';
 const USER_KEY = 'ecom_user';
 
 export const api = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_BASE_URL || '/api',
   headers: {
     'Content-Type': 'application/json',
   },
